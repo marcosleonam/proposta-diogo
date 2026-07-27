@@ -7,10 +7,10 @@ export default function Repertorio() {
       <div className="max-w-3xl">
         <Eyebrow>Feito pro seu repertório</Eyebrow>
         <H2>Não é uma IA que aprendeu música na internet.</H2>
-        <p className="mt-6 text-base md:text-lg text-muted leading-relaxed">
+        <p className="mt-6 text-lg md:text-xl text-muted leading-relaxed">
           É um sistema que estuda como{" "}
           <strong className="text-white font-semibold">você</strong> conecta
-          gerações — formação original com nome novo, consagrado com quem está
+          gerações: formação original com nome novo, consagrado com quem está
           chegando, show com narrativa em vez de setlist.
         </p>
       </div>
@@ -31,7 +31,7 @@ export default function Repertorio() {
           <h3 className="text-sm font-bold uppercase tracking-[0.16em] text-muted">
             Hoje
           </h3>
-          <ul className="mt-5 space-y-3 text-[15px] text-muted">
+          <ul className="mt-5 space-y-3 text-base text-muted">
             <li>Ideia na cabeça</li>
             <li>Horas digitando contexto no ChatGPT</li>
             <li>Resposta genérica que você reescreve</li>
@@ -43,7 +43,7 @@ export default function Repertorio() {
           <h3 className="text-sm font-bold uppercase tracking-[0.16em] text-accent">
             Com o agente
           </h3>
-          <ul className="mt-5 space-y-3 text-[15px] text-white/90">
+          <ul className="mt-5 space-y-3 text-base text-white/90">
             <li>Áudio de 30 segundos</li>
             <li>Duas ou três respostas suas</li>
             <li>Estrutura montada no seu padrão</li>

@@ -5,7 +5,7 @@ import Section, { Eyebrow, H2 } from "./Section";
 const itens = [
   {
     q: "Isso não é só um ChatGPT com outro nome?",
-    a: "O modelo é parecido. A diferença é o que ele sabe. O ChatGPT começa do zero em toda conversa — você reexplica seu método, seus artistas, seu formato de proposta. Esse já parte do seu acervo. E devolve documento pronto, não texto pra você formatar.",
+    a: "O modelo é parecido. A diferença é o que ele sabe. O ChatGPT começa do zero em toda conversa: você reexplica seu método, seus artistas, seu formato de proposta. Esse já parte do seu acervo. E devolve documento pronto, não texto pra você formatar.",
   },
   {
     q: "Meu método é meu diferencial. Vou entregar isso pra uma IA?",
@@ -13,7 +13,7 @@ const itens = [
   },
   {
     q: "A IA vai criar no meu lugar?",
-    a: "Não. Ela monta o esqueleto — conceito, estrutura, opções de line-up justificadas. A curadoria continua sua. O que muda é que você passa a editar em vez de começar da página em branco.",
+    a: "Não. Ela monta o esqueleto: conceito, estrutura, opções de line-up justificadas. A curadoria continua sua. O que muda é que você passa a editar em vez de começar da página em branco.",
   },
   {
     q: "Por que Telegram e não WhatsApp?",
@@ -25,7 +25,7 @@ const itens = [
   },
   {
     q: "E se eu não gostar?",
-    a: "Para no piloto. Você fica com o documento do seu método — que já vale por si só, e é seu de qualquer forma.",
+    a: "Para no piloto. Você fica com o documento do seu método, que já vale por si só, e é seu de qualquer forma.",
   },
 ];
 
@@ -44,7 +44,7 @@ export default function FAQ() {
             <button
               onClick={() => setOpen(open === i ? null : i)}
               aria-expanded={open === i}
-              className="w-full flex justify-between items-center gap-4 py-5 text-left font-semibold text-[15px] md:text-base focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
+              className="w-full flex justify-between items-center gap-4 py-5 text-left font-semibold text-base md:text-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
             >
               {it.q}
               <ChevronDown
@@ -54,7 +54,7 @@ export default function FAQ() {
               />
             </button>
             {open === i && (
-              <p className="pb-6 text-[15px] text-muted leading-relaxed">{it.a}</p>
+              <p className="pb-6 text-base text-muted leading-relaxed">{it.a}</p>
             )}
           </div>
         ))}

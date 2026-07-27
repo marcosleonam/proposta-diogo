@@ -3,13 +3,13 @@ import Section, { Eyebrow, H2 } from "./Section";
 const dores = [
   {
     n: "01",
-    t: "A ideia nasce em 5 minutos. O projeto leva 3 dias.",
+    t: "A ideia nasce em 5 minutos. O projeto leva vários dias.",
     d: "Conceito, narrativa, line-up, roteiro, proposta. Tudo digitado do zero, toda vez.",
   },
   {
     n: "02",
     t: "Você reexplica seu método a cada conversa nova.",
-    d: "O ChatGPT não sabe como você conecta gerações. Você é que carrega isso — de novo, e de novo.",
+    d: "O ChatGPT não sabe como você conecta gerações. Você é que carrega isso.",
   },
   {
     n: "03",
@@ -19,7 +19,7 @@ const dores = [
   {
     n: "04",
     t: "Sua melhor curadoria depende de você estar descansado.",
-    d: "Sem um padrão de fora, o projeto sai no nível do dia — não no nível do seu melhor.",
+    d: "Sem um padrão de fora, o projeto sai no nível do dia, não no nível do seu melhor.",
   },
 ];
 
@@ -32,7 +32,7 @@ export default function Gargalo() {
           O trabalho pesado não é criar.
           <br />É estruturar.
         </H2>
-        <p className="mt-6 text-base md:text-lg text-muted leading-relaxed">
+        <p className="mt-6 text-lg md:text-xl text-muted leading-relaxed">
           Você já sabe qual encontro faz sentido antes de qualquer um. O que
           consome é o parto: virar a ideia em algo que dá pra mandar pro artista,
           pro produtor, pro patrocinador.
@@ -51,7 +51,7 @@ export default function Gargalo() {
             <h3 className="mt-3 text-lg md:text-xl font-bold leading-snug">
               {d.t}
             </h3>
-            <p className="mt-3 text-[15px] text-muted leading-relaxed">{d.d}</p>
+            <p className="mt-3 text-base text-muted leading-relaxed">{d.d}</p>
           </div>
         ))}
       </div>

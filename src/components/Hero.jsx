@@ -28,14 +28,14 @@ export default function Hero() {
           <p className="mt-7 text-base sm:text-lg md:text-xl text-muted max-w-2xl leading-relaxed">
             Você manda um áudio. Um agente que conhece o{" "}
             <strong className="text-white font-semibold">seu método</strong> devolve
-            conceito, narrativa, line-up justificado e a proposta comercial —
+            conceito, narrativa, line-up justificado e a proposta comercial,
             montados do jeito que você monta. Sem reexplicar tudo do zero, de novo,
             pro ChatGPT.
           </p>
 
           <div className="mt-10 flex items-start gap-3 rounded-2xl border border-line bg-ink-2/70 p-5 max-w-xl">
             <Mic className="w-5 h-5 text-accent shrink-0 mt-0.5" />
-            <p className="text-sm sm:text-[15px] text-muted leading-relaxed">
+            <p className="text-[15px] sm:text-base text-muted leading-relaxed">
               <span className="text-white">Áudio de 30 segundos:</span> “bora montar
               um Gilberto Gil com a nova geração do afrobeat brasileiro, formato
               imersivo.”

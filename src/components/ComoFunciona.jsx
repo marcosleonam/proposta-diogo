@@ -12,7 +12,7 @@ const passos = [
     icon: MessagesSquare,
     n: "2",
     t: "Ele pergunta só o que falta",
-    d: "Praça, data, duração, porte de orçamento. As mesmas perguntas que você já se faz — porque foram tiradas de você.",
+    d: "Praça, data, duração, porte de orçamento. As mesmas perguntas que você já se faz, porque foram tiradas de você.",
   },
   {
     icon: BookOpen,
@@ -24,7 +24,7 @@ const passos = [
     icon: FileCheck2,
     n: "4",
     t: "Devolve o entregável",
-    d: "Conceito, sinopse narrativa, line-up justificado, esqueleto de roteiro e rascunho de proposta — em documento formatado, não em texto solto pra copiar e colar.",
+    d: "Conceito, sinopse narrativa, line-up justificado, esqueleto de roteiro e rascunho de proposta, em documento formatado, não em texto solto pra copiar e colar.",
   },
 ];
 
@@ -49,13 +49,13 @@ export default function ComoFunciona() {
               <span className="display text-4xl text-line select-none">{n}</span>
             </div>
             <h3 className="mt-5 text-lg md:text-xl font-bold">{t}</h3>
-            <p className="mt-3 text-[15px] text-muted leading-relaxed">{d}</p>
+            <p className="mt-3 text-base text-muted leading-relaxed">{d}</p>
           </div>
         ))}
       </div>
 
       <div className="mt-8 rounded-2xl border border-accent/25 bg-accent/[0.06] p-6 md:p-7">
-        <p className="text-[15px] md:text-base leading-relaxed">
+        <p className="text-base md:text-lg leading-relaxed">
           <strong className="text-accent">Fim.</strong> Sem abrir o ChatGPT, sem
           reescrever prompt, sem formatar documento à mão. A ideia sai da sua
           cabeça e entra na rua no mesmo dia.

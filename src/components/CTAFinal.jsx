@@ -15,10 +15,10 @@ export default function CTAFinal() {
         <h2 className="display text-3xl sm:text-4xl md:text-5xl">
           Dez minutos e você decide.
         </h2>
-        <p className="mt-6 text-base md:text-lg text-muted leading-relaxed">
+        <p className="mt-6 text-lg md:text-xl text-muted leading-relaxed">
           Já montei um protótipo com projetos seus que são públicos. Você manda um
           áudio na minha frente e vê o que volta. Se não te economizar tempo, eu
-          sumo — sem proposta comprida, sem insistência.
+          sumo, sem proposta comprida, sem insistência.
         </p>
         <p className="mt-10 text-sm md:text-base text-white">
           É só me responder por aqui mesmo que a gente marca.

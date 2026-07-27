@@ -10,7 +10,7 @@
   --color-line: #24242C;       /* bordas */
   --color-accent: #E3B23C;     /* dourado palco */
   --color-accent-soft: #F0C860;/* hover do accent */
-  --color-muted: #9A9AA6;      /* texto secundário */
+  --color-muted: #C7C7D2;      /* texto secundário */
 }
 
 html { scroll-behavior: smooth; background-color: var(--color-ink); }
