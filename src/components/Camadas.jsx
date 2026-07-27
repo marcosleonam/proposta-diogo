@@ -1,4 +1,5 @@
-import Section, { Eyebrow, H2 } from "./Section";
+import Section, { Eyebrow, H2, Reveal, Stagger, StaggerItem } from "./Section";
+import Mark from "./Mark";
 import { Brain, Send, FileOutput } from "lucide-react";
 
 const camadas = [
@@ -6,7 +7,8 @@ const camadas = [
     icon: Brain,
     tag: "Camada 1 · o produto de verdade",
     t: "O seu método, documentado",
-    intro: "Antes de qualquer tecnologia, a gente senta e escreve o que hoje só existe na sua cabeça:",
+    intro:
+      "Antes de qualquer tecnologia, a gente senta e escreve o que hoje só existe na sua cabeça:",
     itens: [
       "As perguntas que você sempre se faz",
       "O que faz um encontro entre gerações funcionar",
@@ -43,23 +45,24 @@ const camadas = [
 export default function Camadas() {
   return (
     <Section id="camadas">
-      <div className="max-w-3xl">
+      <Reveal className="max-w-3xl">
         <Eyebrow>A construção</Eyebrow>
         <H2>Três camadas. E a primeira é a que vale.</H2>
         <p className="mt-6 text-lg md:text-xl text-muted leading-relaxed">
-          Qualquer um pluga uma IA num bot. O que ninguém tem é o seu repertório
-          de decisão. É por aí que a gente começa.
+          Qualquer um pluga uma IA num bot.{" "}
+          <Mark>O que ninguém tem é o seu repertório de decisão.</Mark> É por aí
+          que a gente começa.
         </p>
-      </div>
+      </Reveal>
 
-      <div className="mt-12 space-y-5">
+      <Stagger className="mt-12 space-y-5" step={0.14}>
         {camadas.map(({ icon: Icon, tag, t, intro, itens, destaque }) => (
-          <div
+          <StaggerItem
             key={t}
-            className={`rounded-2xl border p-6 md:p-8 ${
+            className={`rounded-2xl border p-6 md:p-8 transition-colors duration-300 ${
               destaque
                 ? "border-accent/40 bg-accent/[0.06]"
-                : "border-line bg-ink-2"
+                : "border-line bg-ink-2 hover:border-accent/30"
             }`}
           >
             <div className="flex flex-col sm:flex-row sm:items-start gap-5">
@@ -72,7 +75,7 @@ export default function Camadas() {
               >
                 <Icon className="w-6 h-6" />
               </div>
-              <div>
+              <div className="min-w-0">
                 <span
                   className={`text-[11px] font-bold uppercase tracking-[0.18em] ${
                     destaque ? "text-accent" : "text-muted"
@@ -88,7 +91,7 @@ export default function Camadas() {
                   {itens.map((i) => (
                     <li key={i} className="flex gap-3 items-start">
                       <span
-                        className={`mt-2 h-1.5 w-1.5 shrink-0 rounded-full ${
+                        className={`mt-[0.6em] h-1.5 w-1.5 shrink-0 rounded-full ${
                           destaque ? "bg-accent" : "bg-muted"
                         }`}
                       />
@@ -100,14 +103,16 @@ export default function Camadas() {
                 </ul>
               </div>
             </div>
-          </div>
+          </StaggerItem>
         ))}
-      </div>
+      </Stagger>
 
-      <p className="mt-8 text-sm md:text-base text-muted max-w-3xl leading-relaxed border-l-2 border-accent pl-5">
-        Sem a Camada 1, isso vira só mais um ChatGPT no Telegram. É por isso que
-        o trabalho começa com uma conversa sua comigo, não com código.
-      </p>
+      <Reveal delay={0.1}>
+        <p className="mt-8 text-base text-muted max-w-3xl leading-relaxed border-l-2 border-accent pl-5">
+          Sem a Camada 1, isso vira só mais um ChatGPT no Telegram. É por isso
+          que o trabalho começa com uma conversa sua comigo, não com código.
+        </p>
+      </Reveal>
     </Section>
   );
 }

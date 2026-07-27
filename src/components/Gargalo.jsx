@@ -1,4 +1,5 @@
-import Section, { Eyebrow, H2 } from "./Section";
+import Section, { Eyebrow, H2, Reveal, Stagger, StaggerItem } from "./Section";
+import Mark from "./Mark";
 
 const dores = [
   {
@@ -26,24 +27,25 @@ const dores = [
 export default function Gargalo() {
   return (
     <Section id="gargalo">
-      <div className="max-w-3xl">
+      <Reveal className="max-w-3xl">
         <Eyebrow>O gargalo</Eyebrow>
         <H2>
           O trabalho pesado não é criar.
           <br />É estruturar.
         </H2>
         <p className="mt-6 text-lg md:text-xl text-muted leading-relaxed">
-          Você já sabe qual encontro faz sentido antes de qualquer um. O que
-          consome é o parto: virar a ideia em algo que dá pra mandar pro artista,
-          pro produtor, pro patrocinador.
+          Você já sabe qual encontro faz sentido antes de qualquer um.{" "}
+          <Mark>O que consome é o parto:</Mark> virar a ideia em algo que dá pra
+          mandar pro artista, pro produtor, pro patrocinador.
         </p>
-      </div>
+      </Reveal>
 
-      <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
+      <Stagger className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
         {dores.map((d) => (
-          <div
+          <StaggerItem
             key={d.n}
-            className="rounded-2xl border border-line bg-ink-2 p-6 md:p-7"
+            className="group rounded-2xl border border-line bg-ink-2 p-6 md:p-7
+                       transition-colors duration-300 hover:border-accent/35"
           >
             <span className="text-xs font-bold tracking-[0.2em] text-accent">
               {d.n}
@@ -52,9 +54,9 @@ export default function Gargalo() {
               {d.t}
             </h3>
             <p className="mt-3 text-base text-muted leading-relaxed">{d.d}</p>
-          </div>
+          </StaggerItem>
         ))}
-      </div>
+      </Stagger>
     </Section>
   );
 }

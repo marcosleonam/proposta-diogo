@@ -1,3 +1,4 @@
+import { MotionConfig } from "framer-motion";
 import ScrollProgress from "./components/ScrollProgress";
 import Hero from "./components/Hero";
 import Marquee from "./components/Marquee";
@@ -12,8 +13,10 @@ import Footer from "./components/Footer";
 
 export default function App() {
   return (
-    <>
+    <MotionConfig reducedMotion="user">
       <ScrollProgress />
+      {/* grão de filme: dá textura de cartaz/película no fundo escuro */}
+      <div className="film-grain" aria-hidden />
       <main className="min-h-screen overflow-x-hidden">
         <Hero />
         <Marquee />
@@ -26,6 +29,6 @@ export default function App() {
         <CTAFinal />
       </main>
       <Footer />
-    </>
+    </MotionConfig>
   );
 }
